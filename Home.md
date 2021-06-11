@@ -6,10 +6,11 @@ LrTMAX is USB MIDI controller associated with Adobe Lightroom & [MIDI2LR](https:
 ## How this work?
 LrTMAX act as MIDI controller in Lightroom system. 
 LrTMAX has 8 buttons and 8 rotator dial, Once LrTMAX connects to PC/Mac, Then push button / rotate dial,  
-LrTMAX sends MIDI event assigned with buttons/dials.
+LrTMAX sends MIDI event assigned with buttons/dials.  
 LrTMAX expanded from [LrE-6](https://github.com/remov-b4-flight/LrE-6) 6 to 8 dials.   
 
-Due to the nature of the embedded system.   this project does not explain individual development software as if it has learned how to use it.  
+Due to the nature of the embedded system,  
+this project does not explain individual development software as if it has learned how to use it.  
 
 ## How to define function assignments?
 At This moment, MIDI channel definitions are in program source code. 
