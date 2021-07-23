@@ -31,7 +31,7 @@ Bills of Materials is placed on same folder with Gerber.
 #### LrTMAX board
 from LrTMAX board, that uses 4 layer pcb design. 
 many of pcb manufacturers still expensive for 4 layer design, 
-but [JLCPCB](https://jlcpcb.com/) services 4 layer pub manufacturing 
+but [JLCPCB](https://jlcpcb.com/) services 4 layer PCB manufacturing 
 with few extra fee.
 
 ### 2. Microcontroller firmware.
@@ -62,7 +62,7 @@ If MIDI symbol value is 0 or not defined, built as HID mode.
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .  
 ### About OLED module  
 Parts are generally sold in Aliexpress 0.91 inch OLED SSD1306 128x32 module.  
-(Please be careful, Do not buy module not mounted on PCB board, Please choose like this...  
+(Please be careful, Do not buy module not mounted on PCB board, Please choose like this...)  
 ![SSD1306 OLED 0.91in.](https://github.com/jenoki/LrE-6/blob/master/OLED_SSD1306_0.91in.jpg)
 ## Licence
 There's several Licences so many sources comes from.
