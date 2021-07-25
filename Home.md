@@ -31,7 +31,9 @@ Bills of Materials is placed on same folder with Gerber.
 from LrTMAX board, that uses 4 layer pcb design. 
 many of pcb manufacturers still expensive for 4 layer design, 
 but [JLCPCB](https://jlcpcb.com/) services 4 layer PCB manufacturing 
-with few extra fee.
+with few extra fee.   
+If you not have confidence with soldering, You can order to assemble   
+all parts on board with PCB order.
 
 ### 2. Microcontroller firmware.
 Firmware works on STM32 micro-controller, Watching whether buttons/dials are pushed and moved, Sending MIDI events to PC/Mac via USB...
