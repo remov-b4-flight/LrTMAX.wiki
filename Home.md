@@ -64,7 +64,7 @@ Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .
 ### About OLED module  
 Parts are generally sold in Aliexpress 0.91 inch OLED SSD1306 128x32 module.  
 (Please be careful, Do not buy module not mounted on PCB board, Please choose like this...)  
-![SSD1306 OLED 0.91in.](https://github.com/jenoki/LrE-6/blob/master/OLED_SSD1306_0.91in.jpg)
+![SSD1306 OLED 0.91in.](https://github.com/remov-b4-flight/LrE-6/blob/master/OLED_SSD1306_0.91in.jpg)
 ## Licence
 There's several Licences so many sources comes from.
 ### Given and modified from [CureMIDI](https://github.com/keshikan/CureMIDI)
