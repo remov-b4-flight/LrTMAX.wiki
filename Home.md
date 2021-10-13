@@ -72,10 +72,10 @@ CC BY
 ### Given and modified from [stm32-ssd1306](https://github.com/afiskon/stm32-ssd1306)
 MIT license 
 ### STM32 HAL driver
-(in /Drivers/ folder) 
+(in /Drivers/ folder)  
 BSD 3 clause Licence
 ### USB Middleware from STMicro 
-(in /Middleware/ST/ folder) 
+(in /Middleware/ST/ folder)  
 [SLA0044](https://www.st.com/content/ccc/resource/legal/legal_agreement/license_agreement/group0/87/0c/3d/ad/0a/ba/44/26/DM00216740/files/DM00216740.pdf/jcr:content/translations/en.DM00216740.pdf)
 ### Others, I wrote
 GPLv3
