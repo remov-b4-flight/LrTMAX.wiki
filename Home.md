@@ -46,8 +46,8 @@ It's enough with chap ST-V2 clone.
 LrE-6 uses ST micro [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)  
 Download and install.   
 Of course Usable with PC/Mac running Lightroom.
-### 3. Micro-B USB cable
-USB type A/C - Micro B cable  
+### 3. Micro-B (or type C) USB cable
+USB type A/C - Micro B (type C) cable  
 Please use fit on your PC/Mac.
 ### 4. PC/Mac installed Lightroom and MIDI2LR
 MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI2LR.
