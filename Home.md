@@ -63,8 +63,19 @@ If MIDI symbol value is 0 or not defined, built as HID mode.
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .  
 ### About OLED module  
 Parts are generally sold in Aliexpress 0.91 inch OLED SSD1306 128x32 module.  
-(Please be careful, Do not buy module not mounted on PCB board, Please choose like this...)  
+(Please be careful, Do not buy module mounted on PCB board, Please choose like this...)  
 ![SSD1306 OLED 0.91in.](https://github.com/remov-b4-flight/LrE-6/blob/master/OLED_SSD1306_0.91in.jpg)
+### About Rotary Encoder  
+Due to height limitation, LrTMAX uses low profile rotary encoder parts (I call '9.5KQ'), It has little difference with   
+rotary encoder generally sold as EC11 type.  
+Main difference is relation of pulse wave form and encoder click stop.  
+EC11 encoder returns both A,B signals to 'H' state in every click stop.   
+But, 9.5KQ type of encoders no return to 'H' state, It alters both 'HH' state and 'LL' state  
+at every click stop.(see /Documents/Roatary_Encoder_Comparison.pdf in detail.)  
+Detect of rotation firmware routines is differ EC11 and 9.5KQ.  
+LrTMAX uses and firmware implements for 9.5KQ, But if you want to use EC11 encoder on your board,
+EC11 detection of rotation firmware routine is in [LrE-6](https://github.com/remov-b4-flight/LrE-6) repo., you can easily port to LrTMAX. 
+
 ## Licence
 There's several Licences so many sources comes from.
 ### Given and modified from [CureMIDI](https://github.com/keshikan/CureMIDI)
