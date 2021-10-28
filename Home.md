@@ -52,12 +52,13 @@ Please use fit on your PC/Mac.
 ### 4. PC/Mac installed Lightroom and MIDI2LR
 MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI2LR.
 ## Building firmware from source
-Firmware has two build mode, MIDI and HID.   
+Now LrTMAX has only MIDI build.  
+(Firmware has two build mode, MIDI and HID.   
 MIDI builds act as MIDI controller. HID builds works as USB HID keyboard.  
 Two modes are determined on build.
 It can’t change on operation.  
 On build, If symbol MIDI value is 1, built binary as MIDI mode.
-If MIDI symbol value is 0 or not defined, built as HID mode.
+If MIDI symbol value is 0 or not defined, built as HID mode.)
 
 ## About BOM
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .  
@@ -66,15 +67,14 @@ Parts are generally sold in Aliexpress 0.91 inch OLED SSD1306 128x32 module.
 (Please be careful, Do not buy module mounted on PCB board, Please choose like this...)  
 ![SSD1306 OLED 0.91in.](https://github.com/remov-b4-flight/LrE-6/blob/master/OLED_SSD1306_0.91in.jpg)
 ### About Rotary Encoder  
-Due to height limitation, LrTMAX uses low profile rotary encoder parts (I call '9.5KQ'), It has little difference with   
-rotary encoder generally sold as EC11 type.  
+Due to height limitation, LrTMAX uses low profile rotary encoder parts (I call '9.5KQ').   It has little difference with rotary encoder generally sold as EC11 type.  
 Main difference is relation of pulse wave form and encoder click stop.  
-EC11 encoder returns both A,B signals to 'H' state in every click stop.   
-But, 9.5KQ type of encoders no return to 'H' state, It alters both 'HH' state and 'LL' state  
-at every click stop.(see /Documents/Roatary_Encoder_Comparison.pdf in detail.)  
-Detect of rotation firmware routines is differ EC11 and 9.5KQ.  
-LrTMAX uses and firmware implements for 9.5KQ, But if you want to use EC11 encoder on your board,
-EC11 detection of rotation firmware routine is in [LrE-6](https://github.com/remov-b4-flight/LrE-6) repo., you can easily port to LrTMAX. 
+EC11 encoder returns both A,B signals to 'HH' state in every click stop.   
+But, 9.5KQ type of encoders A,B signals no return to 'HH' state,  
+It alters both 'HH' state and 'LL' state at every click stop.(see /Documents/Roatary_Encoder_Comparison.pdf in detail.)  
+Detect of rotation in firmware routines is differ EC11 and 9.5KQ.  
+LrTMAX uses and firmware implements for 9.5KQ, But if you want to use EC11 encoder on your board,  
+EC11 detection of rotation firmware routine is in brother [LrE-6](https://github.com/remov-b4-flight/LrE-6) repo., you can easily port to LrTMAX. 
 
 ## Licence
 There's several Licences so many sources comes from.
@@ -89,7 +89,7 @@ BSD 3 clause Licence
 (in /Middleware/ST/ folder)  
 [SLA0044](https://www.st.com/content/ccc/resource/legal/legal_agreement/license_agreement/group0/87/0c/3d/ad/0a/ba/44/26/DM00216740/files/DM00216740.pdf/jcr:content/translations/en.DM00216740.pdf)
 ### Others, I wrote
-GPLv3
+BSD 3 Clause Licence  
 
 ## Links
 ### STM32CubeIDE
