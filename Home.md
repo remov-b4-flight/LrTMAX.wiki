@@ -39,11 +39,11 @@ all parts on board with PCB order.
 Firmware works on STM32 micro-controller, Watching whether buttons/dials are pushed and moved, Sending MIDI events to PC/Mac via USB...
 
 ## What Equipments is needed?
-### 1. ST micro 'ST-Link/V2' programmer debugger.
-Used for programming STM32 chip.(key definitions also)
-It's enough with chap ST-V2 clone.
+### 1. ST micro 'ST-Link/V2' programmer debugger.  
+Used for programming STM32 chip.(key definitions also)  
+It's enough with cheap ST-V2 clones.
 ### 2. PC/Mac (development platform)
-LrE-6 uses ST micro [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)  
+LrTMAX uses ST micro [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)  
 Download and install.   
 Of course Usable with PC/Mac running Lightroom.
 ### 3. Micro-B (or type C) USB cable
@@ -53,13 +53,7 @@ Please use fit on your PC/Mac.
 MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI2LR.
 ## Building firmware from source
 Now LrTMAX has only MIDI build.  
-(Firmware has two build mode, MIDI and HID.   
-MIDI builds act as MIDI controller. HID builds works as USB HID keyboard.  
-Two modes are determined on build.
-It can’t change on operation.  
-On build, If symbol MIDI value is 1, built binary as MIDI mode.
-If MIDI symbol value is 0 or not defined, built as HID mode.)
-
+After cloning this repository,Open project in STM32CubeIDE then Build.
 ## About BOM
 Almost of parts in BOM can buy at [AliExpress](https://aliexpress.com) .  
 ### About OLED module  
