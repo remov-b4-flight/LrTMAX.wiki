@@ -33,7 +33,7 @@ many of pcb manufacturers still expensive for 4 layer design,
 but [JLCPCB](https://jlcpcb.com/) services 4 layer PCB manufacturing 
 with few extra fee.   
 If you not have confidence with soldering, You can order to assemble   
-all parts on board with PCB order.
+all surface mount parts on board with PCB order.
 
 ### 2. Microcontroller firmware.
 Firmware works on STM32 micro-controller, Watching whether buttons/dials are pushed and moved, Sending MIDI events to PC/Mac via USB...
@@ -69,6 +69,8 @@ It alters both 'HH' state and 'LL' state at every click stop.(see /Documents/Roa
 Detect of rotation in firmware routines is differ EC11 and 9.5KQ.  
 LrTMAX uses and firmware implements for 9.5KQ, But if you want to use EC11 encoder on your board,  
 EC11 detection of rotation firmware routine is in brother [LrE-6](https://github.com/remov-b4-flight/LrE-6) repo., you can easily port to LrTMAX. 
+### About CPU
+BOM specifies STM32F072C8T6(64Kbytes Flash),But You can use STM32F072CBT6(128Kbytes Flash).
 
 ## Licence
 There's several Licences so many sources comes from.
