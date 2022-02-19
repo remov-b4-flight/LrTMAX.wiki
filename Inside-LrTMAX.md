@@ -14,3 +14,12 @@
 | MPU | 16 |
 | sum | 184 |
 | on descriptor | 200 |
+# USB connection state
+```mermaid
+flowchart LR
+ A[POR] --> B[NOLINK];
+ B[NOLINK] -- establish USB conn. --> C[ESTAB];
+ C[ESTAB] --> D[LINKED];
+ D[LINKED] -- disconnected --> E[DISCONN];
+ E[DISCONN] --> B[NOLINK];
+```
