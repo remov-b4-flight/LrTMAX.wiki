@@ -17,9 +17,8 @@
 # USB connection state
 ``` mermaid
 graph TD;
- A[POR] --> B[NOLINK];
- B[NOLINK] -- establish USB conn. --> C[ESTAB];
- C[ESTAB] --> D[LINKED];
- D[LINKED] -- disconnected --> E[DISCONN];
- E[DISCONN] --> B[NOLINK];
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
 ```
