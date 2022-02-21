@@ -15,7 +15,7 @@
 | sum | 184 |
 | on descriptor | 200 |
 # USB connection state
-```mermaid
+``` mermaid
 flowchart LR
  A[POR] --> B[NOLINK];
  B[NOLINK] -- establish USB conn. --> C[ESTAB];
