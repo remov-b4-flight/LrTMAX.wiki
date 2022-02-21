@@ -15,10 +15,11 @@
 | sum | 184 |
 | on descriptor | 200 |
 # USB connection state
-``` mermaid
+```mermaid
 graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+ A["POR"] --> B["NO LINK"];
+ B["NO LINK"] -- establish USB conn. --> C[ESTAB];
+ C[ESTAB] --> D[LINKED];
+ D[LINKED] -- disconnected --> E[DISCONN];
+ E[DISCONN] --> B[NOLINK];
 ```
