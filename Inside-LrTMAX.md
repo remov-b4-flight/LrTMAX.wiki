@@ -16,7 +16,7 @@
 | on descriptor | 200 |
 # USB connection state
 ``` mermaid
-flowchart LR
+graph TD;
  A[POR] --> B[NOLINK];
  B[NOLINK] -- establish USB conn. --> C[ESTAB];
  C[ESTAB] --> D[LINKED];
