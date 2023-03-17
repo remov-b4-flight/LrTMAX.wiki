@@ -39,18 +39,18 @@ all surface mount parts on board with PCB order.
 Firmware works on STM32 micro-controller, Watching whether buttons/dials are pushed and moved, Sending MIDI events to PC/Mac via USB...
 
 ## What Equipments is needed?
-### 1. ST micro 'ST-Link/V2' programmer debugger.  
+### 1. STMicroelectronics 'ST-Link/V2' programmer debugger.  
 Used for programming STM32 chip.(key definitions also)  
 It's enough with cheap ST-V2 clones.
 ### 2. PC/Mac (development platform)
-LrTMAX uses ST micro [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)  
+LrTMAX uses STMicroelectonics [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)  
 Download and install.   
 Of course Usable with PC/Mac running Lightroom.
-### 3. Micro-B (or type C) USB cable
-USB type A/C - Micro B (type C) cable  
+### 3. type C(or MicroB) USB cable
+USB type A/C - type C(or MicroB) cable  
 Please use fit on your PC/Mac.
 ### 4. PC/Mac installed Lightroom and MIDI2LR
-MIDI events are sent by LrE-6,converted into Lightroom edits/adjustments by MIDI2LR.
+MIDI events are sent by LrTMAX,converted into Lightroom edits/adjustments by MIDI2LR.
 ## Building firmware from source
 Now LrTMAX has only MIDI build.  
 After cloning this repository,Open project in STM32CubeIDE then Build.
