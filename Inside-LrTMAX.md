@@ -24,7 +24,8 @@ graph TD;
  D[LINKED] -- disconnected --> E[DISCONN];
  E[DISCONN] --> B[NOLINK];
 ```
-### DFU Bootloader
+# Special key combinations 
+## Call DFU Bootloader
 push & hold SW1 and SW3 when USB connect.
-### Firmware reboot usage
+## Firmware reboot
 push SW1 and SW8 simultaneously.
