@@ -6,6 +6,7 @@
 | TIM6  | Neopixel flashing timer. |
 | TIM7  | OLED display control timer. |
 | TIM14 | spin lock timer used for make OLED command interval<br> and make Neopixel 'RESET' state. | 
+| TIM15 | Make timing for encoder de-chater. | 
 # Power consumption
 | element | power(mA) |
 | ------- | ----- |
@@ -23,3 +24,7 @@ graph TD;
  D[LINKED] -- disconnected --> E[DISCONN];
  E[DISCONN] --> B[NOLINK];
 ```
+### DFU Bootloader
+push & hold SW1 and SW3 when USB connect.
+### Firmware reboot usage
+push SW1 and SW8 simultaneously.
