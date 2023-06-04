@@ -2,7 +2,7 @@ Welcome to the LrTMAX wiki!
 
 ## What’s this?
 LrTMAX is USB MIDI controller associated with Adobe Lightroom Classic & [MIDI2LR](https://github.com/rsjaffe/MIDI2LR) .  
-![LrTMAX photo](https://github.com/remov-b4-flight/LrTMAX/blob/master/LrTMAX_photo.png)    
+![LrTMAX photo](https://github.com/remov-b4-flight/LrTMAX.documents/blob/master/LrTMAX_photo.png)    
 ## How this work?
 LrTMAX act as MIDI controller in Lightroom system. 
 LrTMAX has 8 buttons and 8 rotator dial, Once LrTMAX connects to PC/Mac, Then push button / rotate dial,  
