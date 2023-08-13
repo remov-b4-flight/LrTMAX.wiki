@@ -39,5 +39,5 @@ push & hold SW1 and SW3 when USB connect.
 ## Firmware reboot
 push SW1 and SW8 simultaneously.
 # Rotary Encoder spec.
-30 positioning, 15 pulses rotation.
+30 positioning, 15 pulses rotation.  
 Minimum pulse width = 5mSec.
